@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+*.log_bak
+.DS_Store
+.pytest_cache/
